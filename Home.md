@@ -58,9 +58,3 @@ Plays block game.
 这是一个只有 **Fabric** 的mod，目前仅适用于 **Minecraft 1.18.2**。
 
 对于较旧的 MC 版本，请尝试 [multiconnect](https://www.curseforge.com/minecraft/mc-mods/multiconnect) 注意：multiconnect 未经测试且不隶属于 altoclef，使用风险自负！）
-
-## [Usage Guide](usage.md)
-
-## [TODO's/Future Features](todos.md)
-
-## [Development Guide](develop.md)
